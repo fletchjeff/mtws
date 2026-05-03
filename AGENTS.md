@@ -52,6 +52,7 @@ Assume someone might open a file in six months to borrow an idea. Clarity is gen
 
 ## Reference Routing
 - Start with `AGENT_REFERENCE.md` to choose the smallest relevant reference set before reading code broadly.
+- For the six new engines and the 12-slot expansion, read `TRACKER.md` after `AGENT_REFERENCE.md` and update it whenever research, design, solo prototype, build, flash, integration, or hardware validation status changes.
 - Use the smallest matching bucket for the task: `reference/utility_pair/` for reusable DSP helpers, repo-root `ComputerCard.h` for platform behavior, `reference/workshop_computer_examples/` for board-level examples, and `reference/10_twists/` for larger oscillator architecture.
 - When a task touches both platform behavior and DSP, read the relevant platform reference first, then the smallest matching DSP reference.
 
